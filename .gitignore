@@ -1,0 +1,11 @@
+.worktrees/
+backend/target/
+frontend/node_modules/
+frontend/dist/
+.env
+.env.*
+!*.example
+application-local.yml
+backend/src/main/resources/application-dev.yml
+*.iml
+.idea/

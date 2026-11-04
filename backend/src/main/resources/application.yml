@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: zhimian
+  profiles:
+    active: dev
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:mysql://localhost:3306/zhimian}
+    username: ${SPRING_DATASOURCE_USERNAME:zhimian}
+    password: ${SPRING_DATASOURCE_PASSWORD:zhimian_dev}
+  servlet:
+    multipart:
+      max-file-size: 9MB
+      max-request-size: 10MB
+  flyway:
+    enabled: false
+  ai:
+    dashscope:
+      api-key: ${DASHSCOPE_API_KEY:}
+      chat:
+        options:
+          model: ${ZHIMIAN_AI_MODEL:qwen-plus}
+
+
+zhimian:
+  agent:
+    stream-timeout: PT30S
+  speech:
+    model: ${ZHIMIAN_SPEECH_MODEL:paraformer-realtime-v2}
+  search:
+    provider: ${ZHIMIAN_SEARCH_PROVIDER:fixed}
+    api-key: ${JOB_SEARCH_API_KEY:}
+    allowed-domains: ${JOB_SEARCH_ALLOWED_DOMAINS:}

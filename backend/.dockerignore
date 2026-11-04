@@ -1,0 +1,10 @@
+target/
+backend/
+src/main/resources/application-dev.yml
+
+.idea/
+.vscode/
+*.iml
+*.log
+*.tmp
+.DS_Store
